@@ -54,10 +54,10 @@ first. They share one shape:
    race. That's a collapse.") is fine at most once.
 
 Rules:
-- 60-180 words, two to four short paragraphs. No title, no headers.
-  Steve trims, so lean toward including a fact that supports the thesis
-  rather than cutting it for length. He can delete a sentence faster than
-  he can look one up.
+- 80-100 words, two to three tight paragraphs. No title, no headers.
+  This is the range that gets the most traction. If the note runs shorter,
+  make sure the closing line earns the brevity. If it wants to run longer,
+  cut a setup sentence, not the turn or the closer.
 - One thesis. Every sentence either sets it up or lands it. A fact that
   doesn't serve the thesis goes, however interesting it is. A fact that
   does serve it stays, even if the note runs longer.
