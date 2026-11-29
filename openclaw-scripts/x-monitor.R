@@ -569,6 +569,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("nfl division leaders", "kansas city chiefs", "denver broncos", "chicago bears", "detroit lions", "san francisco 49ers", "tiebreaker rules", "common games record", "point differential", "division record", "8-2 record", "chiefs vs broncos", "nfc north", "afc west", "playoff seeding"),
     summary = "Analysis of NFL division leaders using tiebreaker rules, ranking the top six plus underrated teams like Bears and Rams."
   )
+,
+  list(
+    slug = "what-weve-got-here-is-failure-to",
+    keywords = c("iowa football", "cfp rankings", "schedule strength", "opponent win percentage", "trimmed mean", "big ten", "sec", "alabama", "texas", "tennessee", "byu", "texas tech", "oregon", "indiana", "northern iowa"),
+    summary = "Iowa's schedule strength isn't as weak as perceived once outlier opponents are removed using statistical trimming."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
