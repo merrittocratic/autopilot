@@ -575,6 +575,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("iowa football", "cfp rankings", "schedule strength", "opponent win percentage", "trimmed mean", "big ten", "sec", "alabama", "texas", "tennessee", "byu", "texas tech", "oregon", "indiana", "northern iowa"),
     summary = "Iowa's schedule strength isn't as weak as perceived once outlier opponents are removed using statistical trimming."
   )
+,
+  list(
+    slug = "you-are-the-weakest-link-goodbye",
+    keywords = c("usc trojans", "cfp rankings", "college football playoff", "ucla bruins", "indiana hoosiers", "alabama", "championship weekend", "power 4", "at-large teams", "big ten title game", "sp+ rankings", "net epa", "conference champions", "playoff contention", "strength of schedule"),
+    summary = "UCLA's Big Ten title game result determines if USC or Alabama can sneak into the College Football Playoff."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
