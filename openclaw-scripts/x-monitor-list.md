@@ -18,6 +18,7 @@ each line. Edit this file to promote/demote accounts.
 
 - @ColinCowherd [tier:1A] — The Herd, FS1. Strategic stretch-goal target.
 - @TheHerd [tier:1A] — show account amplifying Cowherd's takes
+- @dannykanell [tier:1A] — Dan Kanell, CBS Sports / SiriusXM, national college football radio host
 - @BillSimmons [tier:2] — The Ringer founder, podcast-pipeline adjacent
 
 ## NFL (Draft-First, Analytics-Weighted)
@@ -49,11 +50,6 @@ each line. Edit this file to promote/demote accounts.
 ### Sports media
 - @TheRingerNFL [tier:1B] — Ringer NFL coverage
 - @danorlovsky7 [tier:2] -- Dan Orlovsky, ESPN, QB film and takes
-
-## College Football / Ohio State
-
-### Fan + local media (2026-11-04 -- where Steve's own replies get the most traction)
-- @dannykanell [tier:1A] -- Dan Kanell, CBS Sports / SiriusXM, national college football media
 
 ## Golf
 
