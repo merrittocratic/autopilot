@@ -54,7 +54,7 @@ each line. Edit this file to promote/demote accounts.
 
 ### Fan + local media (2026-11-04 -- where Steve's own replies get the most traction)
 - @TheBuckeyeNut [tier:1B] -- Ohio State fan/news account
-- @dannykannel [tier:1A] -- Dan Kannel, national college football media
+- @dannykanell [tier:1A] -- Dan Kanell, CBS Sports / SiriusXM, national college football media
 
 ## Golf
 
