@@ -581,6 +581,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("usc trojans", "cfp rankings", "college football playoff", "ucla bruins", "indiana hoosiers", "alabama", "championship weekend", "power 4", "at-large teams", "big ten title game", "sp+ rankings", "net epa", "conference champions", "playoff contention", "strength of schedule"),
     summary = "UCLA's Big Ten title game result determines if USC or Alabama can sneak into the College Football Playoff."
   )
+,
+  list(
+    slug = "well-were-waiting",
+    keywords = c("12-team playoff", "first-round bye", "notre dame", "georgia", "ohio state", "epa (expected points added)", "adjusted net epa", "strength of schedule", "playoff bracket", "bcs championship", "december layoff", "big ten championship game", "playoff seeding", "offensive epa", "defensive epa"),
+    summary = "First-round byes historically underperform; Notre Dame's extended layoff raises concerns about timing in 12-team playoff format."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
