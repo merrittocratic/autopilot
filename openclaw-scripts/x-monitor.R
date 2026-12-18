@@ -587,6 +587,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("12-team playoff", "first-round bye", "notre dame", "georgia", "ohio state", "epa (expected points added)", "adjusted net epa", "strength of schedule", "playoff bracket", "bcs championship", "december layoff", "big ten championship game", "playoff seeding", "offensive epa", "defensive epa"),
     summary = "First-round byes historically underperform; Notre Dame's extended layoff raises concerns about timing in 12-team playoff format."
   )
+,
+  list(
+    slug = "hes-going-to-play-either-way",
+    keywords = c("thomas castellanos", "texas tech", "miami", "college football playoff", "darian mensah", "will hammond", "epa per dropback", "eligibility ruling", "kentucky appeals court", "red raiders offense", "cfp forfeit", "quarterback comparison", "yards per attempt", "passing touchdowns", "texas tech defense"),
+    summary = "Texas Tech must decide whether ineligible QB Castellanos plays vs. Miami despite CFP forfeit threat."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
