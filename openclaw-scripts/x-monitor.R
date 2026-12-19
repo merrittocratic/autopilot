@@ -593,6 +593,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("thomas castellanos", "texas tech", "miami", "college football playoff", "darian mensah", "will hammond", "epa per dropback", "eligibility ruling", "kentucky appeals court", "red raiders offense", "cfp forfeit", "quarterback comparison", "yards per attempt", "passing touchdowns", "texas tech defense"),
     summary = "Texas Tech must decide whether ineligible QB Castellanos plays vs. Miami despite CFP forfeit threat."
   )
+,
+  list(
+    slug = "so-youre-telling-me-theres-a-chance",
+    keywords = c("nba prop lines", "vegas odds", "shai gilgeous-alexander", "thunder vs raptors", "points predictions", "player performance modeling", "basketball analytics", "sports betting lines", "rotation players", "points plus rebounds plus assists", "merrittocracy.org/nba", "scoring range forecasts", "nba predictions", "sportsbook lines", "player prop betting"),
+    summary = "TheMerrittocracy built an NBA prediction model that matches Vegas prop lines by providing honest performance ranges rather than single-number guesses."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
