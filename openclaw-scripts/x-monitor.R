@@ -599,6 +599,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("nba prop lines", "vegas odds", "shai gilgeous-alexander", "thunder vs raptors", "points predictions", "player performance modeling", "basketball analytics", "sports betting lines", "rotation players", "points plus rebounds plus assists", "merrittocracy.org/nba", "scoring range forecasts", "nba predictions", "sportsbook lines", "player prop betting"),
     summary = "TheMerrittocracy built an NBA prediction model that matches Vegas prop lines by providing honest performance ranges rather than single-number guesses."
   )
+,
+  list(
+    slug = "life-finds-a-way",
+    keywords = c("cfp first round", "epa per play", "miami hurricanes", "texas tech", "iowa hawkeyes", "tennessee vols", "darian mensah", "thomas castellanos", "pass defense", "run defense", "success rate", "fbs regular season", "offensive efficiency", "defensive performance", "college football playoffs"),
+    summary = "CFP picks went 3-1 but winners often underperformed EPA metrics, exposing flawed analytical reasoning."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
