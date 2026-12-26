@@ -605,6 +605,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("cfp first round", "epa per play", "miami hurricanes", "texas tech", "iowa hawkeyes", "tennessee vols", "darian mensah", "thomas castellanos", "pass defense", "run defense", "success rate", "fbs regular season", "offensive efficiency", "defensive performance", "college football playoffs"),
     summary = "CFP picks went 3-1 but winners often underperformed EPA metrics, exposing flawed analytical reasoning."
   )
+,
+  list(
+    slug = "youll-shoot-your-eye-out",
+    keywords = c("nba christmas day", "nfl christmas games", "net rating", "luka doncic", "jamal murray", "spurs", "celtics", "timberwolves", "lakers", "thunder", "knicks", "nuggets", "rockets", "grizzlies", "nba scheduling conflict"),
+    summary = "NBA's Christmas Day slate struggles to compete with NFL onslaught despite star power and competitive matchups."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
