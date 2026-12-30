@@ -611,6 +611,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("nba christmas day", "nfl christmas games", "net rating", "luka doncic", "jamal murray", "spurs", "celtics", "timberwolves", "lakers", "thunder", "knicks", "nuggets", "rockets", "grizzlies", "nba scheduling conflict"),
     summary = "NBA's Christmas Day slate struggles to compete with NFL onslaught despite star power and competitive matchups."
   )
+,
+  list(
+    slug = "30-for-30",
+    keywords = c("karl-anthony towns", "double-double streak", "30 for 30", "domantas sabonis", "russell westbrook", "nikola jokic", "giannis antetokounmpo", "new york knicks", "rebounds per 36 minutes", "21.2 points", "13.4 rebounds", "big kat", "historic streak", "2026-27 season", "double-double rate"),
+    summary = "Karl-Anthony Towns extends historic 30-game double-double streak, blending elite rebounding with statistical improbability."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
