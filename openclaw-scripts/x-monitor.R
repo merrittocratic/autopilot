@@ -617,6 +617,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("karl-anthony towns", "double-double streak", "30 for 30", "domantas sabonis", "russell westbrook", "nikola jokic", "giannis antetokounmpo", "new york knicks", "rebounds per 36 minutes", "21.2 points", "13.4 rebounds", "big kat", "historic streak", "2026-27 season", "double-double rate"),
     summary = "Karl-Anthony Towns extends historic 30-game double-double streak, blending elite rebounding with statistical improbability."
   )
+,
+  list(
+    slug = "may-the-odds-be-ever-in-your-favor",
+    keywords = c("afc wild card", "steelers", "patriots", "browns", "kansas city chiefs", "houston texans", "new york jets", "las vegas raiders", "aaron rodgers", "mason rudolph", "will howard", "mike mccarthy", "t.j. watt", "net epa per play", "red zone touchdown rate"),
+    summary = "Three backup QB-led AFC teams battle for playoff spots with poor offensive efficiency and uncertain coaching decisions."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
