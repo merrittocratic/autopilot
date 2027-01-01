@@ -623,6 +623,12 @@ ARTICLE_TOPICS <- list(
     keywords = c("afc wild card", "steelers", "patriots", "browns", "kansas city chiefs", "houston texans", "new york jets", "las vegas raiders", "aaron rodgers", "mason rudolph", "will howard", "mike mccarthy", "t.j. watt", "net epa per play", "red zone touchdown rate"),
     summary = "Three backup QB-led AFC teams battle for playoff spots with poor offensive efficiency and uncertain coaching decisions."
   )
+,
+  list(
+    slug = "go-ahead-make-my-day",
+    keywords = c("jeremiah smith", "malachi toney", "ohio state", "miami", "sp+ defense", "epa per target", "wide receiver comparison", "yards per target", "catch rate", "elite defense performance", "sayin", "mensah", "college football stats", "receiver metrics", "target efficiency"),
+    summary = "Jeremiah Smith significantly outperforms Malachi Toney against elite defenses, proving superior quality over volume."
+  )
 )
 
 # Keywords that trigger HARD SKIP (no race, no politics)
